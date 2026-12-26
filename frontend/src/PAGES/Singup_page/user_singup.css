@@ -1,0 +1,91 @@
+.creating_account{
+    display:flex;
+    position:relative;
+    flex-direction: column;
+    width:30%;
+    height: 200px;
+    top:140px;
+    left:30%;
+    align-items: center;
+    gap:20px;
+    padding:70px;
+    border-radius: 20px;
+    border: 2px solid ;
+    box-shadow: 1px 4px 30px rgb(15,82,186,0.5) ;
+
+}
+
+.name{
+    display:flex;
+    position:relative;
+    width:40%;
+    border-radius: 15px;
+    padding: 2px 7px;
+    border-color:cadetblue;
+    background-color:rgb(239, 233, 223);
+    color:rgb(70, 44, 44);
+}
+.Username{
+    display:flex;
+    position:relative;
+    width:40%;
+    border-radius: 15px;
+    padding: 2px 7px;
+    border-color:cadetblue;
+    background-color:rgb(239, 233, 223);
+    color:rgb(70, 44, 44);
+
+}
+
+.password-{
+    display:flex;
+    position:relative;
+    width:40%;
+    border-radius: 15px;
+    padding: 2px 7px;
+    border-color:rgb(108, 179, 141);
+    background-color:rgb(239, 233, 223);
+    color:rgb(70, 44, 44);
+
+}
+
+.mail{
+    display:flex;
+    position:relative;
+    width:40%;
+    border-radius: 15px;
+    padding: 2px 7px;
+    border-color:rgb(108, 179, 141);
+    background-color:rgb(239, 233, 223);
+    color:rgb(70, 44, 44);
+
+}
+
+.mobile{
+    display:flex;
+    position:relative;
+    width:40%;
+    border-radius: 15px;
+    padding: 2px 7px;
+    border-color:rgb(108, 179, 141);
+    background-color:rgb(239, 233, 223);
+    color:rgb(70, 44, 44);
+
+}
+
+.submit{
+    background-color: rgb(2, 158, 255);
+    color: white;
+    border: none;
+    height: 36px;
+    width: 74px;
+    border-radius: 18px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+.submit:hover {
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+  }
